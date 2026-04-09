@@ -1,0 +1,7 @@
+streamlit
+pandas
+yfinance
+vaderSentiment
+apscheduler
+bcrypt
+requests
